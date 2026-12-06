@@ -3,6 +3,16 @@
 The add-on uses its own [semantic version](https://semver.org) from 1.0.0 on. Each entry names the
 WG-Easy version it bundles. Versions up to 15.5.0 followed WG-Easy's numbering.
 
+## 1.0.4
+
+Bundles **WG-Easy 15.5.0**.
+
+- **WebSocket library (`ws`) updated to 8.23.1** (from 8.22.1). It fixes a denial-of-service flaw
+  (a peer flooding Ping frames could exhaust memory) and tightens header checks. The add-on gets
+  `ws` only through the MQTT client, which uses it just for `ws://`/`wss://` broker addresses; the
+  add-on connects over `mqtt://`/`mqtts://`, so this is a precaution with no change in behaviour.
+- Nothing to do when updating.
+
 ## 1.0.3
 
 Bundles **WG-Easy 15.5.0**.
