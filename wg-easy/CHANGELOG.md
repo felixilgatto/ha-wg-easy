@@ -3,6 +3,18 @@
 The add-on uses its own [semantic version](https://semver.org) from 1.0.0 on. Each entry names the
 WG-Easy version it bundles. Versions up to 15.5.0 followed WG-Easy's numbering.
 
+## 1.0.3
+
+Bundles **WG-Easy 15.5.0**.
+
+- **Security: MQTT client updated to 5.17.0** (from 5.16.1). It fixes
+  [GHSA-c7vh-4qgc-w67h](https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-c7vh-4qgc-w67h):
+  after a malformed packet from the broker, the client kept the connection open and could read
+  part of a message as packets. Now it drops the connection and reconnects, so you may see an
+  `MQTT error` line followed by a reconnect in the log. The other advisory fixed in this release
+  (GHSA-vp96-jq7h-5x6g) only affects browsers and does not concern the add-on.
+- Nothing to do when updating.
+
 ## 1.0.2
 
 Bundles **WG-Easy 15.5.0**.
